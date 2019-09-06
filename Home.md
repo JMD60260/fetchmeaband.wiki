@@ -1,4 +1,4 @@
-# Welcome to the Fetch Me A Band wiki!
+``# Welcome to the Fetch Me A Band wiki!
 ## Ce site aurait du être fait grâce a GIT FLOW mais selon les conseils de Guillaume nous ne le ferons pas
 > ## Kit de survie Git Flow 
 
@@ -44,4 +44,4 @@
 
 #### Commandes Guillaume ####
 
-![commande](https://github.com/JMD60260/fetchmeaband/tree/master/app/assets/images/cheatsheet.png)
+![commande](`https://github.com/JMD60260/fetchmeaband/tree/master/app/assets/images/cheatsheet.png`)
