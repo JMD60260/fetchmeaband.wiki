@@ -41,3 +41,7 @@
 >test error si input vide
 
 >test je debranche tout
+
+#### Commandes Guillaume ####
+
+![commande](cheatsheet.png)
