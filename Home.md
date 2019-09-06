@@ -1,5 +1,5 @@
 # Welcome to the Fetch Me A Band wiki!
-## Ce site a été fait grâce a GIT FLOW
+## Ce site aurait du être fait grâce a GIT FLOW mais selon les conseils de Guillaume nous ne le ferons pas
 > ## Kit de survie Git Flow 
 
 > -	Une fois sur master faire GIT FLOW INIT (VALIDEZ TOUT SANS RIEN MODIFIER) vous allez arriver sur la branche develop
@@ -35,3 +35,9 @@
 > A ce moment DEVELOP ET MASTER sont identiques dire à tout le monde de faire GIT PULL ORIGIN DEVELOP ET idem avec master comme ça tout le monde est à jour.
 
 > Apres on continue toujours pareil…
+
+>test autoroute bdd 0  +1 bdd 1 ok
+
+>test error si input vide
+
+>test je debranche tout
