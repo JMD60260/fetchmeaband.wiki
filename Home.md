@@ -44,4 +44,4 @@
 
 #### Commandes Guillaume ####
 
-![commande](https://slides.com/guillaume-faure-dumont/autour-du-code-5/live#/9/1)
+![Commande](fetchmeaband/app/assets/images/cheatsheet.png)
