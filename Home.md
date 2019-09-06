@@ -42,5 +42,5 @@
 
 >test je debranche tout
 
-#### Commandes Guillaume ####
+#### Commandes Guillaume FAURE-DUMONT ####
 ![commande](https://github.com/JMD60260/fetchmeaband/blob/master/app/assets/images/cheatsheet.png)
