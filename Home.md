@@ -44,4 +44,4 @@
 
 #### Commandes Guillaume ####
 
-![Commande](fetchmeaband/app/assets/images/cheatsheet.png)
+![Commande](../cheatsheet.png)
