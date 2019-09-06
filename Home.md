@@ -43,5 +43,4 @@
 >test je debranche tout
 
 #### Commandes Guillaume ####
-
-![Commande](../master/app/assets/images/cheasheet.png)
+![commande](https://github.com/JMD60260/fetchmeaband/blob/master/app/assets/images/cheatsheet.png)
