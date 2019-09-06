@@ -44,4 +44,4 @@
 
 #### Commandes Guillaume ####
 
-![Commande](../cheatsheet.png)
+![Commande](../master/app/assets/images/cheasheet.png)
