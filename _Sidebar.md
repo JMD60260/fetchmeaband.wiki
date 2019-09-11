@@ -6,6 +6,8 @@
 - slack: @Nazanin :smile:
 - ©Jean-Marc DARDY
 - slack: @JM :smile:
+- ©Jasmine Banchereau
+- slack: @Jasmine Banchereau :smile:
   
 ### Mentor ###
 
