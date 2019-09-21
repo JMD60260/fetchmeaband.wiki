@@ -7,7 +7,7 @@
 - ©Jean-Marc DARDY
 - slack: @JM :smile:
 - ©Jasmine Banchereau
-- slack: @Jasmine Banchereau :smile:
+- slack: @Jasmine Banchereau
   
 ### Mentor ###
 
