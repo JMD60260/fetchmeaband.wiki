@@ -45,3 +45,12 @@
 #### Commandes Guillaume FAURE-DUMONT ####
 
 ![commande](https://github.com/JMD60260/fetchmeaband/blob/master/app/assets/images/commande.png)
+
+#### Welcome_mail ####
+
+![welcome_mail](https://github.com/JMD60260/fetchmeaband/blob/master/app/assets/images/welcome_mail.png)
+
+#### Mail de messages prives si user non connecte ####
+
+![mailbox](https://github.com/JMD60260/fetchmeaband/blob/master/app/assets/images/mailbox_from_fetchmeaband.png)
+
