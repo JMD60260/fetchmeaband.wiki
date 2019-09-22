@@ -54,3 +54,6 @@
 
 ![mailbox](https://github.com/JMD60260/fetchmeaband/blob/master/app/assets/images/mailbox_from_fetchmeaband.png)
 
+#### Newsletter automatique ####
+
+![newsletter](https://github.com/JMD60260/fetchmeaband/blob/master/app/assets/images/newsletter.png)
